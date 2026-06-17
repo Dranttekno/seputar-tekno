@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tutorial Komputer & HP</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+}
+
+header{
+    background:#0066cc;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+nav{
+    background:#003366;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+}
+
+.hero{
+    text-align:center;
+    padding:50px 20px;
+    background:white;
+}
+
+.hero h2{
+    margin-bottom:15px;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:30px auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:20px;
+}
+
+.card h3{
+    margin-bottom:10px;
+    color:#0066cc;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:15px;
+    background:#0066cc;
+    color:white;
+    padding:10px 15px;
+    text-decoration:none;
+    border-radius:5px;
+}
+
+footer{
+    background:#003366;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Tutorial Komputer & HP</h1>
+    <p>Belajar Teknologi dengan Mudah</p>
+</header>
+
+<nav>
+    <a href="#">Beranda</a>
+    <a href="#">Komputer</a>
+    <a href="#">Android</a>
+    <a href="#">Microsoft Office</a>
+    <a href="#">Kontak</a>
+</nav>
+
+<section class="hero">
+    <h2>Selamat Datang</h2>
+    <p>Temukan tutorial komputer, laptop, Android, dan aplikasi sehari-hari.</p>
+</section>
+
+<div class="container">
+
+    <div class="card">
+        <img src="https://picsum.photos/600/400?computer" alt="">
+        <div class="card-content">
+            <h3>Cara Menggunakan Microsoft Word</h3>
+            <p>Pelajari dasar-dasar Microsoft Word untuk pemula.</p>
+            <a href="#" class="btn">Baca Tutorial</a>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://picsum.photos/600/400?laptop" alt="">
+        <div class="card-content">
+            <h3>Cara Install Windows</h3>
+            <p>Panduan lengkap install Windows langkah demi langkah.</p>
+            <a href="#" class="btn">Baca Tutorial</a>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://picsum.photos/600/400?smartphone" alt="">
+        <div class="card-content">
+            <h3>Cara Menggunakan HP Android</h3>
+            <p>Belajar Android untuk pemula dengan mudah.</p>
+            <a href="#" class="btn">Baca Tutorial</a>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://picsum.photos/600/400?printer" alt="">
+        <div class="card-content">
+            <h3>Cara Menghubungkan Printer</h3>
+            <p>Tutorial menghubungkan printer ke laptop dan PC.</p>
+            <a href="#" class="btn">Baca Tutorial</a>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://picsum.photos/600/400?excel" alt="">
+        <div class="card-content">
+            <h3>Belajar Microsoft Excel</h3>
+            <p>Rumus-rumus dasar Excel yang wajib diketahui.</p>
+            <a href="#" class="btn">Baca Tutorial</a>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://picsum.photos/600/400?internet" alt="">
+        <div class="card-content">
+            <h3>Cara Membuat Email Gmail</h3>
+            <p>Panduan membuat akun Gmail terbaru.</p>
+            <a href="#" class="btn">Baca Tutorial</a>
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 Tutorial Komputer & HP | Semua Hak Dilindungi</p>
+</footer>
+
+</body>
+</html>
